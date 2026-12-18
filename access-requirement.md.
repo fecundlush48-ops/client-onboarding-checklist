@@ -1,0 +1,5 @@
+# Access Requirements
+- SSO Provider: SAML 2.0 metadata file from client IT
+- Admin Contacts: Primary and backup email addresses
+- Sandbox Environment: Read/write API keys for initial testing
+- Data Export: Sample CSV of historical records for migration
